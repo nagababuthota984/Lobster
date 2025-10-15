@@ -6,6 +6,8 @@ namespace Lobster.API.Controllers;
 [Route("api/[controller]")]
 public class JobsController : ControllerBase
 {
+    //TODO: Manage jobs in temporal server via this controller.
+
     private readonly ILogger<JobsController> _logger;
     public JobsController(ILogger<JobsController> logger)
     {
