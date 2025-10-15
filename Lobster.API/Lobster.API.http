@@ -1,0 +1,6 @@
+@Lobster.API_HostAddress = http://localhost:5248
+
+GET {{Lobster.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

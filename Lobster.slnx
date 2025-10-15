@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="Lobster.API/Lobster.API.csproj" />
+  <Project Path="Lobster.AppHost/Lobster.AppHost.csproj" />
+  <Project Path="Lobster.Console/Lobster.Console.csproj" />
+  <Project Path="Lobster.Core/Lobster.Core.csproj" />
+  <Project Path="Lobster.ServiceDefaults/Lobster.ServiceDefaults.csproj" />
+  <Project Path="Lobster.Workflow/Lobster.Workflow.csproj" />
+</Solution>
